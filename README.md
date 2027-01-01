@@ -13,7 +13,7 @@ A VR mod for **Enter the Gungeon** on PC. The dungeon lies in front of you as a 
 It is made and tested with the Epic version. The launcher finds and starts the Steam and GOG versions too, but this was only tested with stand-in files, so please report how it goes. GOG also offers a 32-bit version, which cannot run the mod.
 
 ## Install
-1. Download `GungeonVR-0.8.7.zip` from the [latest release](https://github.com/Laffer/GungeonVR/releases/latest) and unzip it anywhere.
+1. Download `GungeonVR-0.8.8.zip` from the [latest release](https://github.com/Laffer/GungeonVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **GungeonVR.exe** and press **INSTALL**. It finds the game by itself, or lets you choose the folder.
 3. Start SteamVR (or your headset's own software), put the headset on and press **PLAY IN VR**.
 
